@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Project Book — Oscar Gutiérrez · pedidos.com</title>
+  <meta name="description" content="Portfolio técnico de proyectos de automatización, IA y e-commerce desarrollados para pedidos.com"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="demos.css"/>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-bg">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+  </div>
+  <nav class="nav">
+    <div class="nav-logo">
+      <span class="logo-dot"></span>
+      <span>Oscar Gutiérrez</span>
+    </div>
+    <div class="nav-links">
+      <a href="#proyectos">Proyectos</a>
+      <a href="#habilidades">Skills</a>
+      <button class="btn-theme" id="themeToggle" onclick="toggleTheme()" title="Cambiar tema">☀️</button>
+      <button class="btn-pdf" onclick="generatePDF()">⬇ Exportar PDF</button>
+    </div>
+  </nav>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-content">
+        <div class="hero-badge">AI-Driven Operations &amp; Commerce · pedidos.com</div>
+        <h1 class="hero-title">Project<br/><span class="gradient-text">Book</span></h1>
+        <p class="hero-sub">Construyo plataformas de <strong>inteligencia artificial y automatización</strong> que impulsan ventas, optimizan la operación y convierten datos en decisiones de negocio. Motores de recomendación semántica (BM25 + embeddings), pipelines autónomos diarios, módulos con seguridad empresarial y agentes de IA — todo con <strong>arquitectura modular</strong>, desplegado en producción y escalable sin aumentar el equipo.</p>
+        <div class="hero-chips">
+          <span class="chip">Python</span>
+          <span class="chip">FastAPI</span>
+          <span class="chip">Gemini AI</span>
+          <span class="chip">Google Cloud</span>
+          <span class="chip">macOS Automation</span>
+        </div>
+        <div class="hero-cta">
+          <a href="#proyectos" class="btn-primary">Ver proyectos →</a>
+          <a href="#habilidades" class="btn-ghost">Skills</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-target="22">0</span><span class="stat-label">Proyectos</span></div>
+        <div class="stat"><span class="stat-num" data-target="12">0</span><span class="stat-label">Automatizaciones</span></div>
+        <div class="stat"><span class="stat-num" data-target="320">0</span><span class="stat-label">Hrs/mes ahorradas</span></div>
+        <div class="stat"><span class="stat-num" data-target="548">0</span><span class="stat-label">Docs sistematizados</span></div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hv-card">
+        <div class="hv-header">
+          <span class="hv-header-dot"></span>
+          Stack Tecnológico
+        </div>
+        <div class="hv-items" id="heroStackItems"></div>
+        <div class="hv-footer">
+          <div class="hv-tag">15 tecnologías</div>
+          <div class="hv-tag">22 proyectos</div>
+          <div class="hv-tag">2025 — 2026</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- FILTERS -->
+<section class="filters-section" id="proyectos">
+  <div class="container">
+    <h2 class="section-title">Proyectos</h2>
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="automatizacion">Automatización</button>
+      <button class="filter-btn" data-filter="ia">Inteligencia Artificial</button>
+      <button class="filter-btn" data-filter="consola">Consola Central</button>
+      <button class="filter-btn" data-filter="datos">Datos & Reportes</button>
+      <button class="filter-btn" data-filter="imagenes">Imágenes</button>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS GRID -->
+<section class="projects-section">
+  <div class="container">
+    <div class="projects-grid" id="projectsGrid"></div>
+  </div>
+</section>
+
+
+<!-- SKILLS -->
+<section class="skills-section" id="habilidades">
+  <div class="container">
+    <h2 class="section-title">Habilidades & Conocimientos</h2>
+    <p class="section-sub">Tecnologías, metodologías y patrones aprendidos durante el desarrollo de estos proyectos.</p>
+    <div class="skills-grid" id="skillsGrid"></div>
+  </div>
+</section>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
+  <div class="modal" id="modal" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-content" id="modalContent"></div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 Oscar Gutiérrez · pedidos.com · Project Book generado con Antigravity AI</p>
+  </div>
+</footer>
+
+<script src="demos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
